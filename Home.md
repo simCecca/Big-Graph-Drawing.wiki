@@ -33,7 +33,7 @@ two new visualization metaphors have been devised.
     * As far as the area is concerned, space must be exploited by personalizing it, without losing the concept of level, thus going to be inspired by a logarithmic spiral
     * One of the most important aspects is the intelligent reduction of the nodes, leaving their implicit semantics in the graph
     * Interaction with the graph, being able to zoom and drag.
-# Latest Implementations and Research Activities
+
 ## Edges between cut-vertex and bi-connected blocks
 Starting from a cut-vertex it can have many edges inside the bi-connected blocks to which it belongs, in particular these edges are of two types:
 * edges that have other cut-vertexes as endpoints 
