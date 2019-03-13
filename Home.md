@@ -4,7 +4,9 @@ In this project the visualization of large graphs was studied through an innovat
 ## Try it:
 * Illustrative Video: https://youtu.be/BIREovjte1M
 * Try It: https://simcecca.github.io/Techniques-for-Drawing-Large-Graphs-Based-on-Connectivity/BCTreeDraw/index.html
-
+* [see also the previous version and try it on github]
+** previous version illustrative video: https://www.youtube.com/watch?v=CrzPEM2U7Dw
+** previous version GitHub: https://github.com/simCecca/Techniques-for-Drawing-Large-Graphs-Based-on-Connectivity/wiki
 ## Big Graph Drawing
 The visualization of conceptually complex data structures is one of the main objectives for many applications.
 The advent of big data has produced large and complex networks, which means that traditional visualization systems make them too sophisticated to be included in the final detail.
