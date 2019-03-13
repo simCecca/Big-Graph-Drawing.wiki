@@ -3,7 +3,7 @@ In this project the visualization of large graphs was studied through an innovat
 
 ## Try it:
 * Illustrative Video: https://youtu.be/BIREovjte1M
-* Try It: https://simcecca.github.io/Techniques-for-Drawing-Large-Graphs-Based-on-Connectivity/BCTreeDraw/index.html
+* Try It: https://simcecca.github.io/Big-Graph-Drawing/
 * [see also the previous version and try it on github]
     * previous version illustrative video: https://www.youtube.com/watch?v=CrzPEM2U7Dw
     * previous version GitHub: https://github.com/simCecca/Techniques-for-Drawing-Large-Graphs-Based-on-Connectivity/wiki
