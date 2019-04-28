@@ -52,5 +52,10 @@ The drawings in thi project use a policy for which:
 * if a bi-connected components is relatively small then it will be displayed completely
 * otherwise a new type of proxy graph will be used, which will display the nodes with the largest degree in the graph
 
+## Query the Graph
+Once you have such a visualization it is particularly important to have the possibility to query the graph:
+* Ask for information on a node, understanding in which block it is contained
+* Ask for a shortest path between two nodes, thus having information about their distance; how many cutting vertices there are in the middle (even of the same block).
+
 ![newGraphs](http://simonececcarelli.altervista.org/TechniquesForDrawingLargeGraphsBasedOnConnectivity/images/newGraphs.png)
 ![tecnologies](http://simonececcarelli.altervista.org/TechniquesForDrawingLargeGraphsBasedOnConnectivity/images/tecnologie.PNG)
